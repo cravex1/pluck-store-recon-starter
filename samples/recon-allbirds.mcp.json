@@ -1,0 +1,177 @@
+{
+  "url": "https://www.allbirds.com/products/mens-tree-runners",
+  "via": "mcp",
+  "fetchedAt": "2026-12-09T08:22:36.705Z",
+  "ms": 523,
+  "errors": {},
+  "stack": {
+    "url": "https://www.allbirds.com/products/mens-tree-runners",
+    "hostname": "www.allbirds.com",
+    "platform": "Shopify",
+    "payments": [
+      "Apple Pay"
+    ],
+    "pixelsAndAnalytics": [
+      "Google Tag Manager",
+      "Hotjar / Clarity"
+    ],
+    "marketingAndCommerceApps": [
+      "Yotpo",
+      "Attentive SMS"
+    ],
+    "hasLiveShoppingWidget": false,
+    "currency": "USD",
+    "title": "Allbirds Men's Shoes | Shop Sustainable Footwear for Men",
+    "latencyMs": 204,
+    "x402Endpoint": "https://plucklive.com/api/x402/store-tech-stack"
+  },
+  "seo": {
+    "url": "https://www.allbirds.com/products/mens-tree-runners",
+    "seoGeoScore": 88,
+    "grade": "A",
+    "title": {
+      "text": "Allbirds: Sustainable Men’s Shoes, Wear-All-Day Comfort",
+      "length": 55,
+      "ok": true
+    },
+    "description": {
+      "text": "Shop Allbirds—Men's shoes with wear-all-day comfort, including Tree Dashers & Tree Runners, sustainably made from natural materials.",
+      "length": 132,
+      "ok": true
+    },
+    "canonical": "https://www.allbirds.com/collections/mens",
+    "h1Count": 1,
+    "hasViewport": true,
+    "hasOpenGraph": true,
+    "hasTwitterCard": true,
+    "jsonLdTypes": [],
+    "hasLlmsTxt": true,
+    "robotsTxtFound": true,
+    "aiCrawlersBlocked": [],
+    "fixes": [
+      "Add Schema.org JSON-LD (Product, Offer, FAQPage) for AI search citations."
+    ],
+    "latencyMs": 166,
+    "x402Endpoint": "https://plucklive.com/api/x402/seo-meta-audit"
+  },
+  "product": {
+    "sourceUrl": "https://www.allbirds.com/products/mens-tree-runners",
+    "title": "Allbirds Men's Shoes | Shop Sustainable Footwear for Men",
+    "brand": "Allbirds",
+    "priceUsd": 0,
+    "currency": "USD",
+    "variants": [
+      {
+        "id": "v-default",
+        "label": "Standard",
+        "priceCents": 0,
+        "inStock": true
+      }
+    ],
+    "facts": [
+      "Made with sustainable, natural materials, Allbirds are shoes you will feel good in, and good about.",
+      "Shop sustainable men's shoes in Tree or Wool."
+    ],
+    "x402Endpoint": "https://plucklive.com/api/x402/shopify-extract"
+  },
+  "page": {
+    "url": "https://www.allbirds.com/products/mens-tree-runners",
+    "title": "Allbirds Men's Shoes | Shop Sustainable Footwear for Men",
+    "description": "Made with sustainable, natural materials, Allbirds are shoes you will feel good in, and good about. Shop sustainable men's shoes in Tree or Wool.",
+    "canonical": "https://www.allbirds.com/collections/mens",
+    "price": null,
+    "currency": null,
+    "headings": [
+      "## Added to Cart",
+      "# Men's Shoes",
+      "### Select a size"
+    ],
+    "markdown": "- Allbirds: Sustainable Men’s Shoes, Wear-All-Day Comfort Holiday Sale Up to 60% off select styles. Shop Men Shop Women Free ground shipping on orders over $100 ## Added to Cart 0' class='mb-3 flex flex-col gap-2 md:mb-4'> 0'> Spend more to earn free shipping! Shipping $5.00 Subtotal 0' class='bg-natural-white-60 py-6' data-post-atc-recommendations > ### # Men's Shoes Sustainable, supportive, and wildly comfortable, our sneakers are always ready when you are. Filter and Sort men women Filter Collapse filters (32 products) Apply filters men women Featured Most relevant Best selling Alphabetically, A-Z Alphabetically, Z-A Price, low to high Price, high to low Date, old to new Date, new to old Filter and Sort Filter and Sort Sort By Featured\n- Most relevant\n- Best selling\n- Alphabetically, A-Z\n- Alphabetically, Z-A\n- Price, low to high\n- Price, high to low\n- Date, old to new\n- Date, new to old\n \n \n\n \n\n \n \n \n \n\n Size \n \n \n\n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n \n\n Most of our shoes only come in full sizes. If you're a half size, select your nearest whole size too.\n \n\n \n- 8\n- 8.5\n- 9\n- 9.5\n- 10\n- 10.5\n- 11\n- 11.5\n- 12\n- 12.5\n- 13\n- 13.5\n- 14\n- 15\n- W4.5 M3\n- W5.5 M4\n- W6.5 M5\n- W7.5 M6\n- W8.5 M7\n- W9.5 M8\n- W10.5 M9\n- W11.5 M10\n- W12.5 M11\n- W13.5 M12\n- W14.5 M13\n- W15.5 M14 \n\n \n\n \n \n \n \n\n Color \n \n \n\n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n \n \n- black\n- grey\n- white\n- beige\n- brown\n- red\n- pink\n- yellow\n- green\n- blue\n- navy \n\n \n\n \n \n \n \n\n Price \n \n \n\n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n \n- Under $75\n- $76 - $100\n- $101 - $125\n- $126 - $150\n- Over $150 \n \n\n \n \n \n \n\n Product Type \n \n \n\n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n \n \n- Everyday Sneakers\n- Everyday sneakers\n- Golf\n- High Tops\n- Hiking Shoes\n- Running Shoes\n- Slip Ons\n- Slippers\n- Water-Repellent Shoes \n\n \n\n \n \n \n \n\n Material \n \n \n\n \n \n \n\n \n\n \n \n \n \n\n \n\n \n\n \n \n \n- alternative-leather\n- canvaas\n- canvas\n- cotton\n- sugar\n- tree\n- tree-fiber-blend\n- wool \n\n \n\n \n \n \n \n \n \n\n \n\n \n\n \n\n \n\n \n \n\n \n \n\n \n \n\n \n \n\n \n \n \n \n \n\n \n \n 0 ? 'opacity-0' : 'opacity-100'\"\n width='1024'\n height='1024'\n data-product-handle='mens-wool-runner-nz-natural-black-blizzard'\n loading='eager'\n decoding='async'\n \n :src=\"(cardRefs['7199647924304']?.selectedImage?.src || '//www.allbirds.com/cdn/shop/files/A12013_25Q3_Wool_Runner_NZ_Natural_Black_Blizzard_Sole_PDP_LEFT.png?v=1753733748&width=1024')\"\n src='//www.allbirds.com/cdn/shop/files/A12013_25Q3_Wool_Runner_NZ_Natural_Black_Blizzard_Sole_PDP_LEFT.png?v=1753733748&width=1024'\n \n >\n 0 ? 'opacity-100' : ''\"\n width='1024'\n height='1024'\n loading='lazy'\n fetchpriority='low'\n >\n \n \n\n \n\n \n \n\n Quick add \n \n \n\n \n\n x.available)\"\n :key='v.id'\n type='button'\n class='ab-qa-pill'\n @click.stop.prevent='setActiveVariant(7199647924304, v.id, v.title, true)'\n :aria-label=\"'Add size ' + getVariantLabel(v.title, false) + ' to cart'\"\n v-text='getVariantLabel(v.title, false)'\n > \n \n \n \n \n \n \n \nMen's Wool Runner NZ \n \n \n \n\nNatural Black \n \n \n \n \n \n \n\n \n $110 \n \n \n \n \n \n \n \n \n \n\n \n\n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \n \n\n \n \n \n \n \n \n \n \n \n\n Select Size \n \n\n \n\n \n x.available).length === (cardRefs['7199647924304']?.currentVariants || []).length ? 'All sizes' : ((cardRefs['7199647924304']?.currentVariants || []).filter((x) => x.available).length === 1 ? '1 size' : (cardRefs['7199647924304']?.currentVariants || []).filter((x) => x.available).length + ' sizes'))\" class='ab-qa-bar border-natural-white-60 flex h-10 w-full cursor-pointer items-center justify-center gap-1 rounded-b-2xl border-t py-2 pr-4 pl-3 backdrop-blur-[2px] transition-colors md:hidden'\n \n style='background-color: rgba(255, 255, 255, 0.95)'\n \n @click='void(0) && openSizeModal(7199647924304)'\n >\n \n\n Add \n \n\n \n\n \n\n \n\n \n FINAL SALE \n \n\n \n FINAL SALE \n \n\n \n FINAL SALE \n \n\n \n FINAL SALE \n \n\n \n FINAL SALE \n \n\n \n NEW \n \n \n \n \n\n \n \n 0 ? 'opacity-0' : 'opacity-100'\"\n width='1024'\n height='1024'\n data-product-handle='mens-dasher-nz-blizzard'\n loading='eager'\n decoding='async'\n \n :src=\"(cardRefs['7205197709392']?.selectedImage?.src || '//www.allbirds.com/cdn/shop/files/A12447_26Q1_Dasher-NZ-Blizzard-Blizzard_PDP_LEFT.png?v=1768948090&width=1024')\"\n src='//www.allbirds.com/cdn/shop/files/A12447_26Q1_Dasher-NZ-Blizzard-Blizzard_PDP_LEFT.png?v=1768948090&width=1024'\n \n >\n 0 ? 'opacity-100' : ''\"\n width='1024'\n height='1024'\n loading='lazy'\n fetchpriority='low'\n >\n \n \n\n \n\n \n \n\n Quick add \n \n \n\n \n\n x.available)\"\n :key='v.id'\n type='button'\n class='ab-qa-pill'\n @click.stop.prevent='setActiveVariant(7205197709392, v.id, v.title, true)'\n :aria-label=\"'Add size ' + getVariantLabel(v.title, false) + ' to cart'\"\n v-text='getVariantLabel(v.title, false)'\n > \n \n \n \n \n \n \n \nMen's Dasher NZ \n \n \n \n\nBlizzard \n \n \n \n \n \n \n\n \n $112 \n $140 \n \n \n \n \n \n \n \n \n\n \n\n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n +1\n \n\n \n \n\n \n \n \n \n \n \n \n \n \n\n Select Size \n \n\n \n\n \n x.available).length === (cardRefs['7205197709392']?.currentVariants || []).length ? 'All sizes' : ((cardRefs['7205197709392']?.currentVariants || []).filter((x) => x.available).length === 1 ? '1 size' : (cardRefs['7205197709392']?.currentVariants || []).filter((x) => x.available).length + ' sizes'))\" class='ab-qa-bar border-natural-white-60 flex h-10 w-full cursor-pointer items-center justify-center gap-1 rounded-b-2xl border-t py-2 pr-4 pl-3 backdrop-blur-[2px] transition-colors md:hidden'\n \n style='background-color: rgba(255, 255, 255, 0.95)'\n \n @click='void(0) && openSizeModal(7205197709392)'\n >\n \n\n Add \n \n\n \n\n \n\n \n\n \n \n\n \n \n\n \n FINAL SALE \n \n\n \n \n\n \n \n\n \n FINAL SALE \n \n\n \n \n\n \n FINAL SALE \n \n\n \n FINAL SALE \n \n\n \n \n \n \n \n\n \n \n 0 ? 'opacity-0' : 'opacity-100'\"\n width='1024'\n height='1024'\n data-product-handle='mens-cruiser-dark-navy'\n loading='eager'\n decoding='async'\n \n :src=\"(cardRefs['7193758498896']?.selectedImage?.src || '//www.allbirds.com/cdn/shop/files/A11599_25Q3_Cruiser_Medium_Grey_Blizzard_PDP_LEFT-2000x2000.png?v=1751900636&width=1024')\"\n src='//www.allbirds.com/cdn/shop/files/A11599_25Q3_Cruiser_Medium_Grey_Blizzard_PDP_LEFT-2000x2000.png?v=1751900636&width=1024'\n \n >\n 0 ? 'opacity-100' : ''\"\n width='1024'\n height='1024'\n loading='lazy'\n fetchpriority='low'\n >\n \n \n\n \n\n \n \n\n Quick add \n \n \n\n \n\n x.available)\"\n :key='v.id'\n type='button'\n class='ab-qa-pill'\n @click.stop.prevent='setActiveVariant(7193758498896, v.id, v.title, true)'\n :aria-label=\"'Add size ' + getVariantLabel(v.title, false) + ' to cart'\"\n v-text='getVariantLabel(v.title, false)'\n > \n \n \n \n \n \n \n \nMen's Cruiser \n \n \n \n\nDark Navy \n \n \n \n \n \n \n\n \n $105 \n \n \n \n \n \n \n \n \n \n\n \n\n \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n +5\n \n\n \n \n\n \n \n \n \n \n \n \n \n \n\n Select Size \n \n\n \n\n \n x.available).length === (cardRefs['7193758498896']?.currentVariants || []).length ? 'All sizes' : ((cardRefs['7193758498896']?.currentVariants || []).filter((x) => x.available).length === 1 ? '1 size' : (cardRefs['7193758498896']?.currentVariants || []).filter((x) => x.available).length + ' sizes'))\" class='ab-qa-bar border-natural-white-60 flex h-10 w-full cursor-pointer items-center justify-center gap-1 rounded-b-2xl border-t py-2 pr-4 pl-3 backdrop-blur-[2px] transition-colors md:hidden'\n \n style='background-color: rgba(255, 255, 255, 0.95)'\n \n @click='void(0) && openSizeModal(7193758498896)'\n >\n \n\n Add \n \n\n \n\n \n\n \n\n \n NEW \n \n\n \n FINAL SALE \n \n\n \n NEW \n \n\n \n NEW \n \n \n \n \n\n \n \n 0 ? 'opacity-0' : 'opacity-100'\"\n width='1024'\n height='1024'\n data-product-handle='mens-cruiser-slip-on-mushroom'\n loading='eager'\n decoding='async'\n \n :src=\"(cardRefs['7205206982736']?.selectedImage?.src || '//www.allbirds.com/cdn/shop/files/A12631_26Q1_Cruiser-Slip-On-Mushroom-Mushroom-Sole_PDP_LEFT.png?v=1768947245&width=1024')\"\n src='//www.allbirds.com/cdn/shop/files/A12631_26Q1_Cruiser-Slip-On-Mushroom-Mushroom-Sole_PDP_LEFT.png?v=1768947245&width=1024'\n \n >\n 0 ? 'opacity-100' : ''\"\n width='1024'\n height='1024'\n loading='lazy'\n fetchpriority='low'\n >\n \n \n\n \n\n \n \n\n Quick add \n \n \n\n \n\n x.available)\"\n :key='v.id'\n type='button'\n class='ab-qa-pill'\n @click.stop.prevent='setActiveVariant(7205206982736, v.id, v.title, true)'\n :aria-label=\"'Add size ' + getVarian",
+    "links": [
+      {
+        "text": "Shop Men",
+        "href": "https://www.allbirds.com/collections/bfcm-mens"
+      },
+      {
+        "text": "Shop Women",
+        "href": "https://www.allbirds.com/collections/bfcm-womens"
+      },
+      {
+        "text": "Free ground shipping on orders over $100",
+        "href": "https://www.allbirds.com/collections/shop-all-26"
+      },
+      {
+        "text": "men",
+        "href": "https://www.allbirds.com/collections/mens"
+      },
+      {
+        "text": "women",
+        "href": "https://www.allbirds.com/collections/womens"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-wool-runner-nz-natural-black-blizzard"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-dasher-nz-blizzard"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-cruiser-dark-navy"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-cruiser-slip-on-mushroom"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-wool-cruiser-natural-black"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-wool-cruiser-slip-on-natural-black-blizzard"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-tree-runner-nz-mushroom"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-trail-runners-swt-natural-black-rugged-khaki"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-cruiser-canvas-burnt-olive"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas-blizzard"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-cruiser-jersey"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-runner-nz-jersey"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-varsity-jersey-light-grey-verdant-green"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-cruiser-coastal-true-navy-blizzard-sole"
+      },
+      {
+        "text": "0 ? 'opacity-0' : 'opacity-100'\" width='1024' height='1024' data-product-handle=",
+        "href": "https://www.allbirds.com/products/mens-canvas-runner-nz"
+      }
+    ],
+    "jsonLdTypes": [],
+    "wordCount": 718,
+    "latencyMs": 197,
+    "x402Endpoint": "https://plucklive.com/api/x402/url-markdown"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "x402Version": 2,
+  "resource": "https://plucklive.com/api/x402/url-markdown?url=https%3A%2F%2Fwww.allbirds.com%2Fproducts%2Fmens-tree-runners",
+  "description": "Deterministic zero-LLM clean Markdown, headings, price, links & JSON-LD extractor from any public URL ($0.002 Base USDC)",
+  "offers": [
+    {
+      "scheme": "exact",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "amountBaseUnits": "2000",
+      "amount": 0.002,
+      "payTo": "0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228",
+      "maxTimeoutSeconds": 300
+    }
+  ]
+}

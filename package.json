@@ -1,0 +1,14 @@
+{
+  "name": "pluck-store-recon-starter",
+  "version": "0.1.0",
+  "description": "Zero-dependency Node.js starter for Pluck's agent APIs: free preview routes, the MCP server, and x402 price quotes, wired into a one-command store recon brief.",
+  "type": "module",
+  "bin": { "pluck": "bin/pluck.mjs" },
+  "scripts": {
+    "test": "node --test test/",
+    "recon": "node bin/pluck.mjs recon"
+  },
+  "engines": { "node": ">=18.17" },
+  "license": "MIT",
+  "keywords": ["pluck", "mcp", "x402", "shopify", "tiktok-shop", "agent"]
+}
